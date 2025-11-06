@@ -1,0 +1,5 @@
+{
+  "name": "Clinic Appointment & Patient Management System",
+  "description": "A web-based system for a multi-specialty clinic to digitalize appointment booking, patient registration, and medical history tracking. It helps patients, doctors, and staff manage schedules, appointments, and room availability efficiently.",
+  "requestFramePermissions": []
+}
